@@ -1,0 +1,15 @@
+openai
+matplotlib
+numpy
+PyPDF2
+markdown
+html2text
+tqdm
+tiktoken
+beautifulsoup4
+ipython
+python-dotenv
+requests
+pandas
+jupyter
+ipykernel

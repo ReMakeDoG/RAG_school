@@ -1,0 +1,15 @@
+venv# 虛擬環境
+venv/
+env/
+
+# Python 快取
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 日誌文件
+*.log
+
+# 環境變數
+.env
